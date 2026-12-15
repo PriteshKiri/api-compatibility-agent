@@ -9,6 +9,6 @@ test("GET /api/users/101 returns a user", async () => {
 
   assert.equal(response.status, 200);
   assert.equal(response.body.id, 101);
-  assert.equal(response.body.name, "Pritesh");
+  assert.equal(response.body.fullName, "Pritesh");
 });
 

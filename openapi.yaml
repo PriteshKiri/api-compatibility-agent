@@ -13,15 +13,8 @@ paths:
           in: path
           required: true
           schema:
-            type: object
-            required:
-              - id
-              - fullName
-            properties:
-              id:
-                type: integer
-              fullName:
-                type: string
+            type: integer
+
 
       responses:
         "200":

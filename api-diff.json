@@ -1,0 +1,56 @@
+[
+    {
+        "id": "new-required-request-parameter-property",
+        "text": "added the new required property `fullName` to the `path` request parameter `id`",
+        "level": 3,
+        "operation": "GET",
+        "operationId": "getUser",
+        "path": "/api/users/{id}",
+        "section": "paths",
+        "revisionSource": {
+            "file": "openapi.yaml",
+            "line": 12,
+            "column": 11,
+            "endLine": 24,
+            "endColumn": 29
+        },
+        "fingerprint": "7c2a9f053d74"
+    },
+    {
+        "id": "new-required-request-parameter-property",
+        "text": "added the new required property `id` to the `path` request parameter `id`",
+        "level": 3,
+        "operation": "GET",
+        "operationId": "getUser",
+        "path": "/api/users/{id}",
+        "section": "paths",
+        "revisionSource": {
+            "file": "openapi.yaml",
+            "line": 12,
+            "column": 11,
+            "endLine": 24,
+            "endColumn": 29
+        },
+        "fingerprint": "89a634563a1c"
+    },
+    {
+        "id": "request-parameter-type-changed",
+        "text": "for the `path` request parameter `id`, the `type` was changed from `integer` to `object`",
+        "level": 3,
+        "operation": "GET",
+        "operationId": "getUser",
+        "path": "/api/users/{id}",
+        "section": "paths",
+        "baseSource": {
+            "file": "/tmp/base-openapi.yaml",
+            "line": 16,
+            "column": 13
+        },
+        "revisionSource": {
+            "file": "openapi.yaml",
+            "line": 16,
+            "column": 13
+        },
+        "fingerprint": "f858c6da7ce8"
+    }
+]

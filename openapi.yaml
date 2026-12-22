@@ -15,6 +15,7 @@ paths:
           schema:
             type: integer
 
+
       responses:
         "200":
           description: User information
@@ -30,6 +31,8 @@ paths:
                   id:
                     type: integer
                   name:
+                    type: string
+                  fullName:
                     type: string
                   email:
                     type: string

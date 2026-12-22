@@ -39,6 +39,8 @@ paths:
                     type: integer
                   name:
                     type: string
+                  fullName:
+                    type: string
                   email:
                     type: string
                     format: email
